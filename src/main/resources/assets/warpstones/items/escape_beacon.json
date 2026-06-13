@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "warpstones:block/escape_beacon",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 10040115
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:redstone",
+    "minecraft:glass",
+    "minecraft:spider_eye"
+  ],
+  "result": {
+    "id": "warpstones:escape_crystal",
+    "count": 1
+  }
+}

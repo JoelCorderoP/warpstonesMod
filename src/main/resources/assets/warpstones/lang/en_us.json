@@ -1,0 +1,23 @@
+{
+  "itemGroup.warpstones": "Warpstones",
+  "block.warpstones.home_beacon": "Home Beacon",
+  "block.warpstones.escape_beacon": "Escape Beacon",
+  "item.warpstones.home_beacon": "Home Beacon",
+  "item.warpstones.escape_beacon": "Escape Beacon",
+  "item.warpstones.home_crystal": "Home Crystal",
+  "item.warpstones.escape_crystal": "Escape Crystal",
+  "item.warpstones.bound_escape_crystal": "Bound Escape Crystal",
+  "message.warpstones.escape_not_bound": "Right-click an Escape Beacon with an Escape Crystal to bind it.",
+  "message.warpstones.not_bound": "This crystal is not bound to a beacon. Right-click a beacon to bind it.",
+  "message.warpstones.home_bound": "Home Crystal bound to beacon at %s, %s, %s",
+  "message.warpstones.escape_bound": "Escape Crystal bound to beacon at %s, %s, %s",
+  "message.warpstones.escape_bound_named": "Escape Crystal '%s' bound to beacon at %s, %s, %s",
+  "screen.warpstones.name_crystal": "Name Crystal",
+  "screen.warpstones.name_crystal.hint": "Enter name",
+  "screen.warpstones.name_crystal.confirm": "Confirm",
+  "tooltip.warpstones.crystal_name": "Name: %s",
+  "message.warpstones.home_teleport": "Warped home.",
+  "message.warpstones.escape_teleport": "Emergency warp activated!",
+  "message.warpstones.beacon_missing": "The bound beacon is missing or broken.",
+  "message.warpstones.invalid_dimension": "The bound beacon's dimension is unavailable."
+}

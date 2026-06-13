@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "warpstones:block/home_beacon",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6085589
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "warpstones:block/escape_beacon" }
+  }
+}
